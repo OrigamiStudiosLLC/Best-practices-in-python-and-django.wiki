@@ -5,7 +5,7 @@ The core purpose of this wiki is to list down the best practices of Python that 
 # Sections
 **1**, [**Style Guidelines**](https://github.com/OrigamiStudiosLLC/Best-practices-in-python-and-django/wiki/Style-Guidelines)  
   
-**2**, [**Documentation**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Documentation)  
+**2**, [**Documentation**](https://github.com/OrigamiStudiosLLC/Best-practices-in-python-and-django/wiki/Documentation)  
 
 **3**, [**Linters**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Linters)  
   
