@@ -18,4 +18,4 @@ Linters analyze the code to detect various categories of lint. Those categories 
 ### Python Linters ###
 For Python, we have some super combo linters that are actually multiple linters packaged together. Like **Flake8**, it is capable of both logical and stylistic lint. Some other linters are Pylint, PyFlakes, pycodestyle and pydocstyle.   
 
-In the next section, we are going to explore a very interesting feature of Git that is Git hooks. The combo of linters with Git hooks is the best automation that helps the developers to improve the code quality.
+In the next section, we are going to explore a very interesting feature of Git, that is Git hooks. The combo of linters with Git hooks is the best automation that helps the developers to improve the code quality.
