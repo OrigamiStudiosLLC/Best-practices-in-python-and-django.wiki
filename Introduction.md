@@ -11,4 +11,4 @@ The core purpose of this wiki is to list down the best practices of Python that 
   
 **4**, [**Git hooks**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Git%20Hooks)  
 
-**5**, [**Django Best Practices and Security Checks**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Django%20Best%20Practices%20and%20Security%20checks)
+**5**, [**Django Best Practices and Security Checks**](https://github.com/OrigamiStudiosLLC/Best-practices-in-python-and-django/wiki/Django-Best-Practices-and-Security-checks)
