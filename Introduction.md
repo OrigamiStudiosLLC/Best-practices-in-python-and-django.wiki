@@ -1,0 +1,14 @@
+# **Introduction** #
+In general, code should always be clean, concise and readable. Certain principles like **Don't Repeat Yourself (DRY)**, **loose coupling** and **tight cohesion** should be followed in every project.  
+The core purpose of this wiki is to list down the best practices of Python that should be followed for better quality of code. The first section will cover the basic style guidelines of Python. After understanding the style patterns, we will look into the concept of linters and git hooks. How they will help us to achieve the code quality. The later section will cover the design pattern and best approaches of Django project.
+
+# Sections
+**1**, [**Style Guidelines**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Style%20Guidelines)  
+  
+**2**, [**Documentation**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Documentation)  
+
+**3**, [**Linters**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Linters)  
+  
+**4**, [**Git hooks**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Git%20Hooks)  
+
+**5**, [**Django Best Practices and Security Checks**](https://bitbucket.org/mehroz_ahmed/python-best-practices/wiki/Django%20Best%20Practices%20and%20Security%20checks)
